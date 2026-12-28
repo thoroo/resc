@@ -32,3 +32,15 @@ get_years <- function() {
     three_round = 2008:current_year
   )
 }
+
+
+#' Get the starting year of Eurovision Song Contest
+#'
+#' The function returns the starting year of Eurovision Song Contest.
+#'
+#' @return a numeric value representing the starting year
+#'
+#' @export
+get_starting_year <- function() {
+  min(get_years()$all)
+}

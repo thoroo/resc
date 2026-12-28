@@ -2,6 +2,7 @@
 
 export(get_countrycode)
 export(get_countryname)
+export(get_starting_year)
 export(get_years)
 export(is_valid_country)
 importFrom(rlang,.data)
